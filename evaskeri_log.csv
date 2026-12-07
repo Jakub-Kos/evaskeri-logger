@@ -41722,3 +41722,12 @@ timestamp_iso,epoch,machine,kind,status,in_use,remaining_min
 2026-12-07T19:01:07,1796670067,Dryer 7,dryer,In use,1,2
 2026-12-07T19:01:07,1796670067,Dryer 8,dryer,In use,1,11
 2026-12-07T19:01:07,1796670067,Dryer 9,dryer,In use,1,44
+2026-12-07T19:10:39,1796670639,Washer 1,washer,Available,0,
+2026-12-07T19:10:39,1796670639,Washer 2,washer,Available,0,
+2026-12-07T19:10:39,1796670639,Washer 3,washer,In use,1,62
+2026-12-07T19:10:39,1796670639,Washer 4,washer,Available,0,
+2026-12-07T19:10:39,1796670639,Washer 5,washer,Available,0,
+2026-12-07T19:10:39,1796670639,Washer 6,washer,Available,0,
+2026-12-07T19:10:39,1796670639,Dryer 7,dryer,Available,0,
+2026-12-07T19:10:39,1796670639,Dryer 8,dryer,In use,1,1
+2026-12-07T19:10:39,1796670639,Dryer 9,dryer,In use,1,35
